@@ -88,20 +88,20 @@ Bay area summer school nuts and bolts
 
 #### Books
 * Linear Algebra
-** [Linear Algebra and Its Applications](https://www.amazon.com/Linear-Algebra-Its-Applications-4th/dp/0030105676/ref=sr_1_4?ie=UTF8&qid=1421433773&sr=8-4) - Gilbert Strang 2006
-** [Coding the Matrix: Linear Algebra through Applications to Computer Science](https://www.amazon.com/Coding-Matrix-Algebra-Applications-Computer/dp/0615880991) - Philip N. Klein 2013
+    * [Linear Algebra and Its Applications](https://www.amazon.com/Linear-Algebra-Its-Applications-4th/dp/0030105676/ref=sr_1_4?ie=UTF8&qid=1421433773&sr=8-4) - Gilbert Strang 2006
+    * [Coding the Matrix: Linear Algebra through Applications to Computer Science](https://www.amazon.com/Coding-Matrix-Algebra-Applications-Computer/dp/0615880991) - Philip N. Klein 2013
 * Statistics
-**
+    * 
 * Probability
-** PGM
+    * PGM
 * Information Theory
 ** [Information Theory, Inference and Learning Algorithms](https://www.amazon.com/Information-Theory-Inference-Learning-Algorithms/dp/0521642981/ref=sr_1_4) - David J. C. MacKay 2003 (see below for companion course)
 
 #### Courses
 * Linear Algebra
-** 
+    * 
 * Statistics
-** 
+    * 
 * Probability
 * Information Theory
     * [Cambridge Information Theory, Pattern Recognition, and Neural Networks](https://www.youtube.com/playlist?list=PLruBu5BI5n4aFpG32iMbdWoRVAA-Vcso6) - David J. C. MacKay
