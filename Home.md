@@ -104,7 +104,7 @@ Bay area summer school nuts and bolts
 ** 
 * Probability
 * Information Theory
-* * [Cambridge Information Theory, Pattern Recognition, and Neural Networks](https://www.youtube.com/playlist?list=PLruBu5BI5n4aFpG32iMbdWoRVAA-Vcso6) - David J. C. MacKay
+    * [Cambridge Information Theory, Pattern Recognition, and Neural Networks](https://www.youtube.com/playlist?list=PLruBu5BI5n4aFpG32iMbdWoRVAA-Vcso6) - David J. C. MacKay
 
 ## Blogs
 * [Christopher Olah](http://colah.github.io/)
