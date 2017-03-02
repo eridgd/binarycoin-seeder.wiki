@@ -81,6 +81,12 @@ Bay area summer school nuts and bolts
 * PGM
 
 ## Blogs
+* [Christopher Olah](http://colah.github.io/)
+* [Andrej Karpathy](http://karpathy.github.io/)
+* [Otoro](http://blog.otoro.net/)
+* [FastML](http://fastml.com/)
+* [Google Research Blog](https://research.googleblog.com/)
+
 
 ## Videos
 
