@@ -1,7 +1,7 @@
 ## Table of Contents
 
  - [Intro to Machine Learning](#intro-to-machine-learning)
- - [Deep Learning](#deep-learning)
+ - [Deep Learning / Neural Networks](#deep-learning--neural-networks)
  - [Natural Language Processing](#natural-language-processing)
  - [Computer Vision](#computer-vision)
  - [Reinforcement Learning](#reinforcement-learning)
@@ -44,7 +44,7 @@
 
 #### Awesome Lists
 
-## Deep Learning
+## Deep Learning / Neural Networks
 
 #### Books
 * [Deep Learning](http://www.deeplearningbook.org/) - Goodfellow 2016
